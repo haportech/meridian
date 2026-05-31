@@ -1,0 +1,13 @@
+{
+  "name": "meridian",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && node --watch index.js",
+    "dev:client": "cd client && npx vite --host",
+    "dev": "(cd server && node index.js) & sleep 1 && cd client && npx vite --host",
+    "build": "cd client && npx vite build",
+    "start": "cd server && node index.js"
+  }
+}
